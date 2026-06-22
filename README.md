@@ -1,6 +1,20 @@
 # Notion + Slack Knowledge Assistant
 
-A Streamlit chat app that answers questions by searching your Notion workspace and Slack, powered by Claude via the Anthropic API and MCP (Model Context Protocol).
+# Notion + Slack Knowledge Assistant
+
+> Stop digging through scattered docs. Ask a question and get one cited answer,
+> pulled live from your Notion workspace and Slack history.
+
+Company knowledge lives in too many places — half in Notion, half buried in old
+Slack threads. This assistant searches both in real time and synthesizes a single
+answer with citations, so people can trust where each fact came from. It connects
+directly to live Notion and Slack data through the Model Context Protocol (MCP),
+with a full OAuth flow and automatic token refresh so access never breaks
+mid-session.
+
+**Stack:** Python · Streamlit · Anthropic API (Claude) · MCP · OAuth 2.0
+
+ ![Incident triage interface](images/slack_rag_img.png)
 
 ## How It Works
 
