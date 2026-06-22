@@ -16,6 +16,10 @@ mid-session.
 
  ![Incident triage interface](images/slack_rag_img.png)
 
+## Why This Exist
+
+Company knowledge is scattered across Notion and Slack and nobody can find anything. The project exists so people can just ask a question instead of digging
+
 ## How It Works
 
 ```
